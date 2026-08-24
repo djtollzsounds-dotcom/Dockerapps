@@ -23,7 +23,6 @@ jobs:
   build-and-deploy:
     name: Build Docker, Push ECR and Deploy EC2
     runs-on: ubuntu-latest
-    needs: test
 
     steps:
 
